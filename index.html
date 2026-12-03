@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ari Budi Santosa, Writing Portfolio</title>
+<meta name="description" content="Market analysis, institutional research and crypto education by Ari Budi Santosa, Content Strategist at Pintu in Jakarta, plus his independent writing on Proof of Thoughts.">
+<meta property="og:title" content="Ari Budi Santosa, Writing Portfolio">
+<meta property="og:description" content="Market analysis and institutional research written for Pintu, independent writing on Proof of Thoughts, and the full Pintu Academy archive.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ari-writing-library.netlify.app/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230a68f4'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' text-anchor='middle' fill='%23ffffff'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #f6f4ee;
+    --paper-2: #ebeef5;
+    --ink: #1b1a17;
+    --ink-2: #45423b;
+    --muted: #716d64;
+    --rule: #dcd7ca;
+    --blue: #0a68f4;
+    --blue-ink: #0a56c9;
+    --serif: "Newsreader", Georgia, "Times New Roman", serif;
+    --mono: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #131417;
+      --paper-2: #1a2130;
+      --ink: #eceae4;
+      --ink-2: #c3c0b8;
+      --muted: #8d8a83;
+      --rule: #32333a;
+      --blue: #5b9bff;
+      --blue-ink: #7aaeff;
+    }
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: 19px;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  ::selection { background: var(--blue); color: #fff; }
+
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 32px; }
+  .mono { font-family: var(--mono); font-size: 12px; letter-spacing: 0.02em; color: var(--muted); }
+
+  /* Masthead */
+  .masthead {
+    display: flex; justify-content: space-between; align-items: baseline; gap: 24px;
+    padding: 28px 0 20px; border-bottom: 1px solid var(--ink);
+  }
+  .wordmark { font-size: 20px; font-weight: 600; letter-spacing: -0.01em; text-decoration: none; }
+  .masthead nav { display: flex; gap: 26px; }
+  .masthead nav a { font-family: var(--mono); font-size: 12.5px; color: var(--ink-2); text-decoration: none; }
+  .masthead nav a:hover { color: var(--blue-ink); }
+
+  /* Intro */
+  .intro { padding: 88px 0 56px; }
+  .intro h1 {
+    font-size: clamp(34px, 5.2vw, 58px); line-height: 1.1; font-weight: 400;
+    letter-spacing: -0.02em; margin: 0 0 32px; max-width: 16em;
+  }
+  .intro h1 .pintu { color: var(--blue); font-weight: 500; }
+  .intro p { font-size: 20px; color: var(--ink-2); max-width: 33em; margin: 0; }
+
+  .facts { display: flex; flex-wrap: wrap; gap: 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+  .fact { padding: 20px 40px 22px 0; display: flex; align-items: baseline; gap: 14px; }
+  .fact + .fact { padding-left: 40px; border-left: 1px solid var(--rule); }
+  .fact .num { white-space: nowrap; font-size: 30px; line-height: 1; letter-spacing: -0.01em; }
+  .fact .label { font-size: 16px; color: var(--ink-2); line-height: 1.35; max-width: 17em; }
+
+  section { padding-top: 96px; }
+  h2 { font-size: 30px; font-weight: 400; letter-spacing: -0.01em; margin: 0; }
+
+  /* Start here */
+  .lead-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 20px; }
+  .leads { display: grid; grid-template-columns: 1.3fr 1fr; gap: 20px; align-items: stretch; }
+  .lead {
+    display: flex; flex-direction: column;
+    background: var(--paper-2); border-top: 3px solid var(--blue);
+    padding: 26px 28px 24px;
+  }
+  .lead.main { padding: 32px 34px 30px; }
+  .lead .kicker { font-family: var(--mono); font-size: 12px; color: var(--blue-ink); margin-bottom: 12px; }
+  .lead h3 { font-size: 25px; line-height: 1.2; font-weight: 500; letter-spacing: -0.01em; margin: 0 0 12px; }
+  .lead.main h3 { font-size: 32px; line-height: 1.12; letter-spacing: -0.018em; margin-bottom: 18px; }
+  .lead h3 a { text-decoration: none; }
+  .lead h3 a:hover { color: var(--blue-ink); }
+  .lead p { font-size: 16.5px; color: var(--ink-2); margin: 0 0 18px; }
+  .lead.main p { font-size: 17.5px; }
+  .specs { display: flex; gap: 0; margin: 6px 0 26px; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+  .specs div { padding: 14px 18px 14px 0; font-size: 15px; color: var(--ink-2); line-height: 1.3; }
+  .specs div + div { padding-left: 18px; border-left: 1px solid var(--rule); }
+  .specs b { display: block; font-weight: 400; font-size: 26px; color: var(--ink); letter-spacing: -0.01em; }
+  .lead .links { margin-top: auto; display: flex; flex-wrap: wrap; gap: 8px 22px; }
+  .lead .go { font-family: var(--mono); font-size: 12.5px; color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--rule); padding-bottom: 2px; }
+  .lead .go:hover { color: var(--blue-ink); border-color: var(--blue); }
+
+  /* Proof of Thoughts band */
+  .pot {
+    margin-top: 56px; border: 1px solid var(--ink);
+    display: grid; grid-template-columns: 280px 1fr; 
+  }
+  .pot-id { padding: 26px 28px; border-right: 1px solid var(--ink); display: flex; flex-direction: column; }
+  .pot-id h2 { font-size: 30px; line-height: 1.1; margin: 8px 0 10px; }
+  .pot-id p { margin: 0 0 20px; font-size: 16.5px; color: var(--ink-2); }
+  .pot-id .btn { margin-top: auto; align-self: flex-start; }
+  .pot-list { list-style: none; margin: 0; padding: 0; }
+  .pot-list li { padding: 22px 28px; display: grid; grid-template-columns: 1fr 84px; gap: 20px; }
+  .pot-list li + li { border-top: 1px solid var(--rule); }
+  .pot-list a { font-size: 22px; line-height: 1.25; font-weight: 500; text-decoration: none; }
+  .pot-list a:hover { color: var(--blue-ink); }
+  .pot-list p { margin: 6px 0 0; font-size: 16.5px; color: var(--ink-2); }
+  .pot-list time { text-align: right; padding-top: 6px; white-space: nowrap; }
+
+  /* More work */
+  .section-head { display: grid; grid-template-columns: 220px 1fr; gap: 32px; align-items: baseline; margin-bottom: 22px; }
+  .section-head p { margin: 0; color: var(--ink-2); font-size: 17px; max-width: 36em; }
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 8px 252px; }
+  .filters button {
+    font-family: var(--mono); font-size: 12px; color: var(--ink-2); background: transparent;
+    border: 1px solid var(--rule); border-radius: 999px; padding: 6px 12px; cursor: pointer;
+  }
+  .filters button:hover { border-color: var(--ink-2); }
+  .filters button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+  .filters .count { opacity: 0.6; margin-left: 4px; }
+
+  .group { display: grid; grid-template-columns: 220px 1fr; gap: 32px; border-top: 1px solid var(--ink); padding-top: 16px; margin-top: 36px; }
+  .group[hidden] { display: none; }
+  .group h3 { font-size: 18px; font-weight: 500; margin: 0; }
+  .items { list-style: none; margin: 0; padding: 0; }
+  .item {
+    display: grid; grid-template-columns: 1fr 88px; gap: 24px;
+    padding: 0 0 18px; margin-bottom: 18px; border-bottom: 1px solid var(--rule);
+  }
+  .item:last-child { border-bottom: 0; margin-bottom: 0; }
+  .item a {
+    font-size: 20px; line-height: 1.3; font-weight: 500; text-decoration: none;
+    background-image: linear-gradient(var(--blue), var(--blue)); background-size: 0 1px;
+    background-position: 0 100%; background-repeat: no-repeat;
+    transition: background-size 0.25s ease, color 0.2s ease;
+  }
+  .item a:hover { color: var(--blue-ink); background-size: 100% 1px; }
+  .item a .arrow { font-family: var(--mono); font-size: 13px; color: var(--muted); margin-left: 4px; }
+  .item p { margin: 4px 0 0; font-size: 16.5px; color: var(--ink-2); max-width: 40em; }
+  .item time { text-align: right; padding-top: 5px; white-space: nowrap; }
+
+  /* Archive */
+  .archive { display: grid; grid-template-columns: 220px 1fr; gap: 32px; }
+  .archive > div > p { margin: 0 0 22px; color: var(--ink-2); font-size: 17px; max-width: 36em; }
+  .archive-links { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--ink); }
+  .archive-links a { display: block; text-decoration: none; padding: 20px 24px 24px 0; border-bottom: 1px solid var(--rule); }
+  .archive-links a + a { padding-left: 24px; border-left: 1px solid var(--rule); }
+  .archive-links .t { font-size: 22px; font-weight: 500; line-height: 1.25; margin-top: 6px; }
+  .archive-links a:hover .t { color: var(--blue-ink); }
+
+  .btn { font-family: var(--mono); font-size: 13px; text-decoration: none; color: #fff; background: var(--ink); padding: 12px 18px; white-space: nowrap; }
+  .btn:hover { background: var(--blue); }
+
+  footer { margin-top: 112px; border-top: 1px solid var(--ink); padding: 36px 0 56px; }
+  .foot { display: grid; grid-template-columns: 220px 1fr auto; gap: 32px; align-items: start; }
+  .foot .contact a { display: block; font-size: 22px; text-decoration: none; margin-bottom: 6px; width: fit-content; }
+  .foot .contact a:hover { color: var(--blue-ink); }
+  .foot .contact .mono { margin-top: 14px; display: block; }
+  .foot .stamp { text-align: right; }
+
+  @media (prefers-color-scheme: dark) {
+    .btn { color: var(--paper); background: var(--ink); }
+    .btn:hover { color: #fff; }
+  }
+
+  @media (max-width: 760px) {
+    body { font-size: 18px; }
+    .wrap { padding: 0 20px; }
+    .masthead { flex-direction: column; gap: 10px; }
+    .masthead nav { gap: 18px; flex-wrap: wrap; }
+    .intro { padding: 56px 0 40px; }
+    .intro p { font-size: 18px; }
+    .facts { flex-direction: column; }
+    .fact, .fact + .fact { padding: 16px 0; border-left: 0; }
+    .fact + .fact { border-top: 1px solid var(--rule); }
+    section { padding-top: 72px; }
+    .leads { grid-template-columns: 1fr; }
+    .lead-head { flex-direction: column; gap: 6px; }
+    .lead, .lead.main { padding: 24px 20px; grid-row: auto; }
+    .lead.main h3 { font-size: 26px; }
+    .pot { grid-template-columns: 1fr; margin-top: 40px; }
+    .pot-id { border-right: 0; border-bottom: 1px solid var(--ink); padding: 22px 20px; }
+    .pot-list li { grid-template-columns: 1fr; gap: 4px; padding: 20px; }
+    .pot-list time { text-align: left; padding-top: 0; order: -1; }
+    .pot-list a { font-size: 20px; }
+    .section-head, .group, .archive, .foot { grid-template-columns: 1fr; gap: 12px; }
+    .filters { margin-left: 0; }
+    .group { margin-top: 30px; }
+    .item { grid-template-columns: 1fr; gap: 4px; }
+    .item time { text-align: left; padding-top: 0; order: -1; }
+    .item a { font-size: 19px; }
+    .archive-links { grid-template-columns: 1fr; }
+    .archive-links a + a { padding-left: 0; border-left: 0; }
+    .btn { justify-self: start; }
+    .foot .stamp { text-align: left; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="masthead">
+  <a class="wordmark" href="#">Ari Budi Santosa</a>
+  <nav aria-label="Sections">
+    <a href="#independent">Proof of Thoughts</a>
+    <a href="#start">Start here</a>
+    <a href="#work">All work</a>
+    <a href="#archive">Archive</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="intro">
+  <h1>I explain crypto markets to the people trading on <span class="pintu">Pintu</span>, an OJK&#8209;regulated exchange in Indonesia.</h1>
+  <p>Content Strategist at Pintu since August 2021. A typical week has the Monday market analysis, the report for Pintu VIP clients, and a protocol deep dive. Each quarter I also write Pintu's institutional report. I work from Jakarta.</p>
+</div>
+
+<div class="facts">
+  <div class="fact"><span class="num">200+</span><span class="label">articles, published in English and Bahasa Indonesia</span></div>
+  <div class="fact"><span class="num">5 years</span><span class="label">at Pintu, an exchange with 5M+ registered users</span></div>
+</div>
+
+<aside class="pot" id="independent" aria-label="Proof of Thoughts">
+  <div class="pot-id">
+    <span class="mono">Outside Pintu</span>
+    <h2>Proof of Thoughts</h2>
+    <p>My own analysis, published on Substack under my name.</p>
+    <a class="btn" href="https://proofofthoughts.substack.com/" target="_blank" rel="noopener">Subscribe ↗</a>
+  </div>
+  <ul class="pot-list">
+    <li>
+      <div>
+        <a href="https://proofofthoughts.substack.com/p/bitcoin-bottom-etf-bid-100-days-early" target="_blank" rel="noopener">Bitcoin Bottomed 100 Days Ahead of Schedule</a>
+        <p>Calls the cycle low at $57,749 on July 1. The MVRV Z-score never went below zero this cycle, where earlier bottoms reached -0.36 to -0.60. Any weekly close under that low in the next three months proves it wrong.</p>
+      </div>
+      <time class="mono" datetime="2026-11-03">Nov 2026</time>
+    </li>
+    <li>
+      <div>
+        <a href="https://proofofthoughts.substack.com/p/robinhood-chain-will-be-the-success" target="_blank" rel="noopener">Robinhood Chain Will Be The Success Story for TradFi</a>
+        <p>Argues Robinhood Chain will rank in the top 10 chains within two years.</p>
+      </div>
+      <time class="mono" datetime="2026-07-24">Jul 2026</time>
+    </li>
+  </ul>
+</aside>
+
+<section id="start">
+  <div class="lead-head">
+    <h2>Start here</h2>
+    <span class="mono">The latest from Pintu, Oct to Nov 2026</span>
+  </div>
+  <div class="leads">
+    <article class="lead main">
+      <span class="kicker">Institutional report, Oct 2026</span>
+      <h3><a href="https://pintu.co.id/en/academy/post/stablecoin-regulation-banks-indonesia-2026" target="_blank" rel="noopener">Why Global Banks Started Transacting With Stablecoins in 2026, and Where Indonesia Stands</a></h3>
+      <p>The public article behind Pintu's Q4 2026 institutional report, which I write each quarter.</p>
+      <p>Banks in the US and Malaysia ran live stablecoin and tokenized-deposit transactions this year. Yet only 3.4% of the $90.5 trillion in yearly stablecoin volume is organic activity, per Visa Onchain Analytics, so a payments case should start from organic volume, not the headline number. The report then maps what Law 4/2026 lets Indonesian institutions do before OJK's dedicated rule, targeted for January 2027.</p>
+      <span class="mono" style="display:block;margin:4px 0 8px">Full report: Digital Assets For Indonesian Institutions, Lessons From the Global Front-Runners</span>
+      <div class="specs" aria-label="Full report">
+        <div><b>32</b>pages</div>
+        <div><b>9</b>case studies</div>
+        <div><b>6</b>areas institutions should prepare</div>
+      </div>
+      <div class="links">
+        <a class="go" href="https://pintu.co.id/en/academy/post/stablecoin-regulation-banks-indonesia-2026" target="_blank" rel="noopener">Read the article ↗</a>
+        <a class="go" href="https://tally.so/r/7XX8BR" target="_blank" rel="noopener">Download the 32-page PDF ↗</a>
+      </div>
+    </article>
+    <article class="lead">
+      <span class="kicker">Weekly market analysis, Nov 2026</span>
+      <h3><a href="https://pintu.co.id/en/academy/post/crypto-market-analysis-today-november-2-2026" target="_blank" rel="noopener">Crypto Market Analysis Today (November 2, 2026): Bitcoin Holds Above Its 100-Day SMA After the FOMC and the $6.3 Billion Binance Hack</a></h3>
+      <p>A hawkish Fed hold, a tech sell-off and a $6.3B Binance hack in one week. Liquidations hit $853.5M, yet open interest barely fell, so leverage stayed in the market. Base case $76,500 to $82,000.</p>
+      <p>Bitcoin touched $76,190 on October 30 but closed at $77,198, above the 100-day SMA, so the range set in the previous week's edition held. A daily close below $76,550 invalidates the base case.</p>
+      <div class="links"><a class="go" href="https://pintu.co.id/en/academy/post/crypto-market-analysis-today-november-2-2026" target="_blank" rel="noopener">Read on Pintu Academy ↗</a></div>
+    </article>
+  </div>
+</section>
+
+<section id="work">
+  <div class="section-head">
+    <h2>All work</h2>
+    <p>Seventeen more from Pintu Academy, grouped by format.</p>
+  </div>
+
+  <div class="filters" role="group" aria-label="Filter by format">
+    <button type="button" data-filter="all" aria-pressed="true">All<span class="count">17</span></button>
+    <button type="button" data-filter="digest" aria-pressed="false">Weekly<span class="count">3</span></button>
+    <button type="button" data-filter="macro" aria-pressed="false">Macro<span class="count">4</span></button>
+    <button type="button" data-filter="deep" aria-pressed="false">Deep dives<span class="count">3</span></button>
+    <button type="button" data-filter="strategy" aria-pressed="false">Strategy<span class="count">4</span></button>
+    <button type="button" data-filter="forecast" aria-pressed="false">Forecasts<span class="count">3</span></button>
+  </div>
+
+  <div class="group" data-group="digest">
+    <h3>Weekly analysis</h3>
+    <ul class="items">
+      <li class="item">
+        <div>
+          <a href="https://pintu.co.id/en/academy/post/crypto-market-analysis-today-rate-hike-odds-jump-to-86-7" target="_blank" rel="noopener">Crypto Market Analysis Today: Rate Hike Odds Jump to 86.7%<span class="arrow">↗</span></a>
+          <p>CME FedWatch put September hike odds at 86.7%, up from 48.4% a month earlier, while spot Bitcoin ETFs lost $462.7M in four days. Argues the dot plot mattered more than the rate decision.</p>
+        </div>
+        <time class="mono" datetime="2026-09">Sep 2026</time>
+      </li>
+      <li class="item">
+        <div>
+          <a href="https://pintu.co.id/en/academy/post/weekly-crypto-narratives-btc-holds-strong-despite-market-uncertainties" target="_blank" rel="noopener">Weekly Crypto Narratives: BTC Holds Strong Despite Market Uncertainties<span class="arrow">↗</span></a>
+          <p>One issue of the weekly series that pairs the news with on-chain data.</p>
+        </div>
+        <time class="mono" datetime="2025-06">Jun 2025</time>
+      </li>
+      <li class="item">
+        <div>
+          <a href="https://pintu.co.id/en/academy/post/weekly-crypto-narratives-btc-nearing-ath-while-altcoins-stumble" target="_blank" rel="noopener">Weekly Crypto Narratives: BTC Nearing ATH While Altcoins Stumble<span class="arrow">↗</span></a>
+          <p>The week of the Circle IPO and Pump.fun's $4B token sale.</p>
+        </div>
+        <time class="mono" datetime="2025-06">Jun 2025</time>
+      </li>
+    </ul>
+  </div>
+
+  <div class="group" data-group="macro">
+    <h3>Macro and cycles</h3>
+    <ul class="items">
+      <li class="item">
+        <div>
+          <a href="https://pintu.co.id/en/academy/post/bitcoin-bottom-analysis-bear-market-2026" target="_blank" rel="noopener">Bitcoin Bottom Analysis: Will the Crypto Bear Market End in 2026?<span class="arrow">↗</span></a>
+          <p>Three zones where Bitcoin could bottom, from $60K down to $40K. The deepest sits on the long-term holder realized price, $42,269 at the time.</p>
+        </div>
+        <time class="mono" datetime="2026-03">Mar 2026</time>
+      </li>
+      <li class="item">
+        <div>
+          <a href="https://pintu.co.id/en/academy/post/difference-quantitative-easing-and-quantitative-tightening-in-crypto" target="_blank" rel="noopener">The Liquidity Cycle: How QE and QT Impact the Crypto Market<span class="arrow">↗</span></a>
+          <p>How Fed balance-sheet policy feeds crypto's booms and busts, and what it means when QE and prices move apart, as they did in early 2026.</p>
+        </div>
+        <time class="mono" datetime="2026-02">Feb 2026</time>
+      </li>
+      <li class="item">
+        <div>
+          <a href="https://pintu.co.id/en/academy/post/crypto-narratives-and-catalysts-for-2025" target="_blank" rel="noopener">Crypto Narratives and Catalysts for 2025<span class="arrow">↗</span></a>
+          <p>The 2025 outlook. It picked AI, RWA and stablecoins as the narratives to watch.</p>
+        </div>
+        <time class="mono" datetime="2025-02">Feb 2025</time>
+      </li>
+      <li class="item">
+        <div>
+          <a href="https://pintu.co.id/en/academy/post/4-reasons-q1-2025-is-still-bullish-for-crypto" target="_blank" rel="noopener">4 Reasons Q1 2025 is Still Bullish for Crypto<span class="arrow">↗</span></a>
+          <p>A bullish call for Q1 built on Bitcoin's seasonality.</p>
+        </div>
+        <time class="mono" datetime="2025-02">Feb 2025</time>
+      </li>
+    </ul>
+  </div>
+
+  <div class="group" data-group="deep">
+    <h3>Protocol deep dives</h3>
+    <ul class="items">
+      <li class="item">
+        <div>
+          <a href="https://pintu.co.id/en/academy/post/asset-tokenization" target="_blank" rel="noopener">What is Asset Tokenization? How RWA Works, Types, and Risks in 2026<span class="arrow">↗</span></a>
+          <p>Covers what OJK's POJK 27/2024 and its 2025 amendment mean for tokenized stocks and gold in Indonesia.</p>
+        </div>
+        <time class="mono" datetime="2026-04">Apr 2026</time>
+      </li>
+      <li class="item">
+        <div>
+          <a href="https://pintu.co.id/en/academy/post/what-is-hyperliquid-hype" target="_blank" rel="noopener">What is Hyperliquid?<span class="arrow">↗</span></a>
+          <p>Hyperliquid's market position and the investment case for HYPE.</p>
+        </div>
+        <time class="mono" datetime="2025-03">Mar 2025</time>
+      </li>
+      <li class="item">
+        <div>
+          <a href="https://pintu.co.id/en/academy/post/what-is-sanctum-cloud" target="_blank" rel="noopener">What is Sanctum?<span class="arrow">↗</span></a>
+          <p>Liquid staking infrastructure on Solana, and the CLOUD token.</p>
+        </div>
+        <time class="mono" datetime="2024-08">Aug 2024</time>
+      </li>
+    </ul>
+  </div>
+
+  <div class="group" data-group="strategy">
+    <h3>Strategy and risk</h3>
+    <ul class="items">
+      <li class="item">
+        <div>
+          <a href="https://pintu.co.id/en/academy/post/crypto-bull-market-strategies-4-ways-to-stay-profitable-when-markets-crash" target="_blank" rel="noopener">Crypto Bull Market Strategies: 4 Ways to Stay Profitable When Markets Crash<span class="arrow">↗</span></a>
+          <p>Yield options for a choppy market, from staking to DeFi lending to airdrop farming.</p>
+        </div>
+        <time class="mono" datetime="2025-06">Jun 2025</time>
+      </li>
+      <li class="item">
+        <div>
+          <a href="https://pintu.co.id/en/academy/post/buy-the-dip-strategy" target="_blank" rel="noopener">Crypto Crash! 3 Strategies to Buy the Dip<span class="arrow">↗</span></a>
+          <p>Rounding bottoms and Wyckoff accumulation, and how to time entries with them.</p>
+        </div>
+        <time class="mono" datetime="2025-04">Apr 2025</time>
+      </li>
+      <li class="item">
+        <div>
+          <a href="https://pintu.co.id/en/academy/post/trading-memecoins-how-to-choose-and-when-to-buy" target="_blank" rel="noopener">Memecoin Strategies: How to Choose and When to Buy<span class="arrow">↗</span></a>
+          <p>Picking memecoins and timing entries off correction levels.</p>
+        </div>
+        <time class="mono" datetime="2024-05">May 2024</time>
+      </li>
+      <li class="item">
+        <div>
+          <a href="https://pintu.co.id/en/academy/post/how-to-avoid-meme-coin-scam" target="_blank" rel="noopener">Meme Coin Season: How to Avoid Scam and Rug Pull in Meme Coin<span class="arrow">↗</span></a>
+          <p>Spotting a rug pull with on-chain tools. It also reads a meme coin season as a sign the market is near a top.</p>
+        </div>
+        <time class="mono" datetime="2023-05">May 2023</time>
+      </li>
+    </ul>
+  </div>
+
+  <div class="group" data-group="forecast">
+    <h3>Forecasts</h3>
+    <ul class="items">
+      <li class="item">
+        <div>
+          <a href="https://pintu.co.id/en/academy/post/crypto-predictions-2026-5-key-forecasts-that-could-shape-the-market" target="_blank" rel="noopener">Crypto Predictions 2026: 5 Key Forecasts That Could Shape the Market<span class="arrow">↗</span></a>
+          <p>Bull and bear cases for 2026, testing the four-year cycle against macro liquidity.</p>
+        </div>
+        <time class="mono" datetime="2025-12">Dec 2025</time>
+      </li>
+      <li class="item">
+        <div>
+          <a href="https://pintu.co.id/en/academy/post/q4-2024-crypto-insights" target="_blank" rel="noopener">Q4 2024 Crypto Insights<span class="arrow">↗</span></a>
+          <p>Bitcoin's volatile Q3, and what it set up for Q4.</p>
+        </div>
+        <time class="mono" datetime="2024-10">Oct 2024</time>
+      </li>
+      <li class="item">
+        <div>
+          <a href="https://pintu.co.id/en/academy/post/9-crypto-trends-2024" target="_blank" rel="noopener">Predicting 9 Crypto Trends in 2024<span class="arrow">↗</span></a>
+          <p>Published just after the spot Bitcoin ETF approval. Nine sectors, from modular blockchains to institutional RWA.</p>
+        </div>
+        <time class="mono" datetime="2024-01">Jan 2024</time>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section id="archive">
+  <div class="archive">
+    <h2>Full archive</h2>
+    <div>
+      <p>Every article under my byline at Pintu Academy, newest first.</p>
+      <div class="archive-links">
+        <a href="https://pintu.co.id/en/academy/author/ari-budi-santosa" target="_blank" rel="noopener">
+          <span class="mono">pintu.co.id/en/academy</span>
+          <div class="t">English ↗</div>
+        </a>
+        <a href="https://pintu.co.id/academy/author/ari-budi-santosa" target="_blank" rel="noopener" lang="id">
+          <span class="mono">pintu.co.id/academy</span>
+          <div class="t">Bahasa Indonesia ↗</div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<footer id="contact">
+  <div class="foot">
+    <h2>Contact</h2>
+    <div class="contact">
+      <a href="mailto:aribudi.santosaa@gmail.com">aribudi.santosaa@gmail.com</a>
+      <a href="https://www.linkedin.com/in/ari-budi-santosa-58217b102/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <span class="mono">Jakarta, Indonesia (UTC+7)</span>
+    </div>
+    <div class="stamp mono">Updated Nov 2026</div>
+  </div>
+</footer>
+
+</div>
+
+<script>
+  (function () {
+    var buttons = document.querySelectorAll('.filters button');
+    var groups = document.querySelectorAll('.group');
+    buttons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var f = btn.getAttribute('data-filter');
+        buttons.forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+        groups.forEach(function (g) { g.hidden = !(f === 'all' || g.getAttribute('data-group') === f); });
+      });
+    });
+  })();
+</script>
+</body>
+</html>
