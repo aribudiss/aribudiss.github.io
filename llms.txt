@@ -1,0 +1,70 @@
+# Ari Budi Santosa
+
+> Crypto content strategist at Pintu, an OJK-regulated crypto exchange in Indonesia with 5M+ registered users. Writes weekly market analysis, the macro and on-chain reports for Pintu VIP clients, Pintu's quarterly institutional report and protocol deep dives, in English and Bahasa Indonesia. Publishes independent, graded calls on Proof of Thoughts. Based in Jakarta (UTC+7).
+
+This file is a plain summary of https://ari-writing-library.netlify.app/ for AI agents and recruiters' tools. Every figure here is also on the page.
+
+## Profile
+
+- Current role: Content Strategist, Pintu (PT Pintu Kemana Saja), Mar 2025 to present
+- Earlier at Pintu: Content Writer Specialist (Feb 2023 to Mar 2025), Content Writer (Aug 2021 to Feb 2023). Two promotions.
+- Leads technical analysis and market outlook for Pintu VIP since early 2026, including the weekly and monthly macro and on-chain reports
+- Writes Pintu's quarterly report for institutional clients, first published for Q2 2026
+- 200+ articles in English and Bahasa Indonesia on market analysis, macro, DeFi, RWA, stablecoins, L1 and L2 blockchains
+- Final check on technical accuracy and brand voice across Pintu Academy, the in-app Crypto Calendar, and Pintu's X, Instagram and YouTube
+- Built the editorial style guide and QA framework Pintu's content team has used since 2021
+- Ideas Pintu adopted: the in-app Crypto Calendar, partner-analyst trading signals (an official in-app feature since Oct 2026), weekly catalyst and news posts on X
+- 20+ workshops and seminars in 2025 and 2026 for high-value users, universities and communities
+- Before Pintu: Research Intern, CSIS Indonesia (2020). Freelance researcher, Parahyangan Center for International Studies (2017 to 2018)
+- Education: B.A. International Relations, Parahyangan Catholic University
+- Languages: English, Bahasa Indonesia
+
+## Contact
+
+- Email: aribudi.santosaa@gmail.com
+- LinkedIn: https://www.linkedin.com/in/ari-budi-santosa-58217b102/
+- Proof of Thoughts: https://proofofthoughts.substack.com/
+
+## Institutional reports (Pintu)
+
+- [Why Global Banks Started Transacting With Stablecoins in 2026, and Where Indonesia Stands](https://pintu.co.id/en/academy/post/stablecoin-regulation-banks-indonesia-2026): Q4 2026, 30 Oct 2026. Public article for the 32-page report "Digital Assets For Indonesian Institutions: Lessons From the Global Front-Runners", nine case studies.
+- [Pintu Institutional Report 2026: Stablecoins As The Global Payment Rail](https://pintu.co.id/en/academy/post/stablecoins-global-payment-rail-report): Q3 2026, 16 Jul 2026.
+
+## Proof of Thoughts (independent)
+
+- [Bitcoin Bottomed 100 Days Ahead of Schedule](https://proofofthoughts.substack.com/p/bitcoin-bottom-etf-bid-100-days-early): 3 Nov 2026. Called the cycle low at $57,749. Graded a miss on 9 Dec 2026 by its own rule (a weekly close below $57,749 within three months).
+- [Robinhood Chain Will Be The Success Story for TradFi](https://proofofthoughts.substack.com/p/robinhood-chain-will-be-the-success): 24 Jul 2026. Argues Robinhood Chain will rank in the top 10 chains within two years.
+
+## Calls on record
+
+Graded by the rule each call stated when published. As of 9 Dec 2026, from the 3 Nov 2026 piece:
+
+- "The 1 July low of $57,749 was the bottom of this Bitcoin cycle." Miss. The week ending 6 Dec 2026 closed at $46,402.
+- Correction into the 200-day SMA at $73k, worst case the 200-week SMA at $67.7k, through the Dec 2026 FOMC. Miss. Price broke $67,700 in the week of 9 Nov.
+- CLARITY Act odds of passing in 2027 close to zero with Democrats running both chambers. Open until 31 Dec 2027.
+
+## Pintu Academy, selected
+
+- [Crypto Market Analysis Today (November 2, 2026)](https://pintu.co.id/en/academy/post/crypto-market-analysis-today-november-2-2026): weekly analysis, Nov 2026
+- [Crypto Market Analysis Today: Rate Hike Odds Jump to 86.7%](https://pintu.co.id/en/academy/post/crypto-market-analysis-today-rate-hike-odds-jump-to-86-7): weekly analysis, Sep 2026
+- [Weekly Crypto Narratives: BTC Holds Strong Despite Market Uncertainties](https://pintu.co.id/en/academy/post/weekly-crypto-narratives-btc-holds-strong-despite-market-uncertainties): weekly, Jun 2025
+- [Weekly Crypto Narratives: BTC Nearing ATH While Altcoins Stumble](https://pintu.co.id/en/academy/post/weekly-crypto-narratives-btc-nearing-ath-while-altcoins-stumble): weekly, Jun 2025
+- [Bitcoin Bottom Analysis: Will the Crypto Bear Market End in 2026?](https://pintu.co.id/en/academy/post/bitcoin-bottom-analysis-bear-market-2026): macro, Mar 2026
+- [The Liquidity Cycle: How QE and QT Impact the Crypto Market](https://pintu.co.id/en/academy/post/difference-quantitative-easing-and-quantitative-tightening-in-crypto): macro, Feb 2026
+- [Crypto Narratives and Catalysts for 2025](https://pintu.co.id/en/academy/post/crypto-narratives-and-catalysts-for-2025): macro, Feb 2025
+- [4 Reasons Q1 2025 is Still Bullish for Crypto](https://pintu.co.id/en/academy/post/4-reasons-q1-2025-is-still-bullish-for-crypto): macro, Feb 2025
+- [What is Asset Tokenization? How RWA Works, Types, and Risks in 2026](https://pintu.co.id/en/academy/post/asset-tokenization): deep dive, Apr 2026
+- [What is Hyperliquid?](https://pintu.co.id/en/academy/post/what-is-hyperliquid-hype): deep dive, Mar 2025
+- [What is Sanctum?](https://pintu.co.id/en/academy/post/what-is-sanctum-cloud): deep dive, Aug 2024
+- [Crypto Bull Market Strategies: 4 Ways to Stay Profitable When Markets Crash](https://pintu.co.id/en/academy/post/crypto-bull-market-strategies-4-ways-to-stay-profitable-when-markets-crash): strategy, Jun 2025
+- [Crypto Crash! 3 Strategies to Buy the Dip](https://pintu.co.id/en/academy/post/buy-the-dip-strategy): strategy, Apr 2025
+- [Memecoin Strategies: How to Choose and When to Buy](https://pintu.co.id/en/academy/post/trading-memecoins-how-to-choose-and-when-to-buy): strategy, May 2024
+- [Meme Coin Season: How to Avoid Scam and Rug Pull in Meme Coin](https://pintu.co.id/en/academy/post/how-to-avoid-meme-coin-scam): strategy, May 2023
+- [Crypto Predictions 2026: 5 Key Forecasts That Could Shape the Market](https://pintu.co.id/en/academy/post/crypto-predictions-2026-5-key-forecasts-that-could-shape-the-market): forecast, Dec 2025
+- [Q4 2024 Crypto Insights](https://pintu.co.id/en/academy/post/q4-2024-crypto-insights): forecast, Oct 2024
+- [Predicting 9 Crypto Trends in 2024](https://pintu.co.id/en/academy/post/9-crypto-trends-2024): forecast, Jan 2024
+
+## Full archive
+
+- English: https://pintu.co.id/en/academy/author/ari-budi-santosa
+- Bahasa Indonesia: https://pintu.co.id/academy/author/ari-budi-santosa
